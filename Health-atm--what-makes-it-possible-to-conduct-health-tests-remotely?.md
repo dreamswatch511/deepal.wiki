@@ -52,3 +52,10 @@ The patients can easily access their health reports by using the dashboard of th
 **Conclusion**
 
 Due to the innovative technology and ease of use, health atm is installed at many [healthcare](https://abacityblog.com/health-atm-in-the-medical-sector/) centers. The aim behind cloud clinics to install this system is to make healthcare accessible to all patients, even from remote or rural locations.
+***
+
+***
+
+***
+
+***
